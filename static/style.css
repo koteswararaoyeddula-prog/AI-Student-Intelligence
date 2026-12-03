@@ -1,0 +1,176 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #080d1c;
+    color: #f3f6ff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 25px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin: 25px 0 35px;
+}
+
+.tag {
+    color: #28c9d8;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: clamp(28px, 5vw, 42px);
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #a6b1ca;
+}
+
+.status {
+    color: #4ce0a1;
+    font-size: 12px;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.card {
+    background: #111a30;
+    border: 1px solid #263653;
+    border-radius: 18px;
+    padding: 25px;
+}
+
+.card h2 {
+    margin-bottom: 24px;
+}
+
+label {
+    display: block;
+    margin: 16px 0 8px;
+    color: #c3cce0;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    background: #080f20;
+    border: 1px solid #30415f;
+    color: white;
+    border-radius: 9px;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: 2px solid #637cff;
+}
+
+button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    background: #637cff;
+    color: white;
+    border: 0;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.results {
+    min-height: 400px;
+}
+
+#empty {
+    color: #9ba8c1;
+    line-height: 1.8;
+}
+
+.score-box {
+    text-align: center;
+    padding: 35px 10px;
+    background: #182746;
+    border-radius: 15px;
+}
+
+.score-box span {
+    color: #b7c4df;
+}
+
+.score-box h1 {
+    font-size: 55px;
+    color: #48d9c5;
+    margin-top: 15px;
+}
+
+.risk-box {
+    margin: 20px 0;
+    padding: 17px;
+    background: #19253d;
+    border-radius: 10px;
+}
+
+.results h3 {
+    margin-bottom: 15px;
+}
+
+#recommendations {
+    padding-left: 20px;
+    line-height: 2;
+    color: #c7d1e7;
+}
+
+.error {
+    color: #ff8585;
+    margin-top: 15px;
+}
+
+footer {
+    color: #78869f;
+    text-align: center;
+    margin: 35px 0;
+    font-size: 13px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media(max-width: 750px) {
+    body {
+        padding: 15px;
+    }
+
+    header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+  }
