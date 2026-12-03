@@ -1,82 +1,103 @@
-# AI Student Intelligence
+AI Student Intelligence
 
-An academic machine learning project for
-student performance prediction and risk analysis.
+An academic machine learning application for student performance prediction, academic risk analysis, and personalized learning recommendations.
 
-## Features
+Live Demo
+
+Live Website: https://ai-student-intelligence-yx5k.onrender.com
+
+Features
 
 - Student performance prediction
 - Academic risk classification
-- Personalized recommendations
-- Machine learning model
-- REST API
-- Responsive dashboard
+- Personalized learning recommendations
+- Machine learning model training
+- REST API integration
+- Responsive web dashboard
+- Student academic analysis
 
-## Technologies
+Technologies
 
-- Python
+- Python 3.12
 - Flask
 - NumPy
+- Pandas
 - Scikit-learn
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
 
-## Installation
+Installation
 
-### 1. Clone repository
+1. Clone Repository
 
-git clone https://github.com/YOUR_USERNAME/AI-Student-Intelligence.git
-
+git clone https://github.com/koteswararaoyeddula-prog/AI-Student-Intelligence.git
 cd AI-Student-Intelligence
 
-### 2. Create virtual environment
+2. Create Virtual Environment
 
-python -m venv venv
+py -3.12 -m venv venv
 
-### 3. Activate environment
+3. Activate Environment (Windows)
 
-Windows:
 venv\Scripts\activate
 
-Linux / macOS:
-source venv/bin/activate
+4. Install Dependencies
 
-### 4. Install requirements
+python -m pip install -r requirements.txt
 
-pip install -r requirements.txt
-
-### 5. Train the model
+5. Train the Machine Learning Model
 
 python train_model.py
 
-### 6. Start application
+6. Start Application
 
 python app.py
 
-### 7. Open browser
+7. Open Browser
 
 https://ai-student-intelligence-yx5k.onrender.com
 
-## API
+REST API
 
-POST /api/predict
+Predict Student Performance
 
-GET /health
+"POST /api/predict"
 
-## Dataset
+Health Check
 
-This demonstration uses synthetic data.
-It is not trained on real student records.
+"GET /health"
 
-## Research Limitations
+Dataset
 
-Predictions are experimental estimates,
-not verified academic outcomes.
+This demonstration uses synthetic student data for model development and evaluation.
 
-Real-world deployment requires validated
-datasets, bias testing and privacy safeguards.
+It is not trained on verified real-world student records.
 
-## License
+Model Evaluation
+
+- Mean Absolute Error (MAE): 4.35
+- R² Score: 0.865
+
+These results apply to the project's demonstration dataset and do not establish real-world predictive accuracy.
+
+Research Limitations
+
+Predictions are experimental estimates, not guaranteed academic outcomes.
+
+Real-world deployment requires:
+
+- Validated datasets
+- Bias and fairness testing
+- Student data privacy safeguards
+- Further model evaluation
+
+Deployment
+
+Hosted using Render.
+
+Live URL: https://ai-student-intelligence-yx5k.onrender.com
+
+License
 
 MIT License
