@@ -56,7 +56,7 @@ python app.py
 
 ### 7. Open browser
 
-http://127.0.0.1:5000
+https://ai-student-intelligence-yx5k.onrender.com
 
 ## API
 
